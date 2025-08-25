@@ -1,0 +1,3 @@
+company_blacklist = [
+    "DataAnnotation",
+]
