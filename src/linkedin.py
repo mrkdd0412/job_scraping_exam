@@ -91,7 +91,7 @@ class Linkedin:
             self._initialize()
 
             page = self.browser.new_page()
-            page.goto("https://www.linkedin.com/jobs/search?keywords=Frontend%20Developer&location=Australia")
+            page.goto("https://www.linkedin.com/jobs/search?keywords=Frontend%2BDeveloper&location=United%2BStates&geoId=103644278&f_TPR=r86400&f_JT=F%2CP%2CC&f_WT=2&currentJobId=4294324974&position=2&pageNum=0")
 
              # Try to close sign in modal if it exists (with error handling)
             try:
